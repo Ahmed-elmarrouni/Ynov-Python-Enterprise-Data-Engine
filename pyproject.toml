@@ -1,0 +1,18 @@
+[project]
+name = "data-pipeline-advanced"
+version = "0.1.0"
+description = "Scalable concurrent data platform"
+dependencies = [
+    "pandas",            # For chunk-based processing [cite: 22]
+    "pydantic[email]",   # For data validation [cite: 27]
+    "sqlalchemy",        # For DB optimization and pooling [cite: 25]
+    "psycopg2-binary",   # PostgreSQL driver [cite: 25]
+    "loguru"             # For structured logging [cite: 32]
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",            # For testing strategy [cite: 30]
+    "pytest-cov",        # For coverage requirements [cite: 30]
+    "black"              # For linting 
+]
